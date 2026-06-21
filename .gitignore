@@ -1,0 +1,46 @@
+# ── Secrets (NEVER commit these) ─────────────────────────────────────────────
+.env
+*.env
+.env.*
+config.env
+ft_job_info.json
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── VS Code ───────────────────────────────────────────────────────────────────
+.vscode/
+*.code-workspace
+
+# ── Data & model outputs ──────────────────────────────────────────────────────
+*.jsonl
+*.csv
+*.parquet
+*.pkl
+*.ckpt
+*.bin
+*.safetensors
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
